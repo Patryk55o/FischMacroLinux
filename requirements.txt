@@ -3,5 +3,5 @@ numpy
 pyautogui
 pynput
 requests
-customtkinter
 pillow
+PySide6
